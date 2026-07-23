@@ -67,6 +67,7 @@ module "iam" {
 module "cdn" {
   source = "./modules/cdn"
 
+  project_name       = var.project_name
   bucket_name        = module.storage.bucket_name
   bucket_domain_name = module.storage.bucket_domain_name
 

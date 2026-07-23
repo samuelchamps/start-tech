@@ -4,6 +4,7 @@
 
 resource "aws_s3_bucket" "frontend" {
   bucket = "${var.project_name}-frontend-bucket-samuelchamps"
+
   tags = {
     Name = "${var.project_name}-frontend-bucket"
   }
@@ -33,6 +34,7 @@ resource "aws_s3_bucket_public_access_block" "frontend" {
   ignore_public_acls      = false
   restrict_public_buckets = false
 }
+
 
 ####################################
 # ECR Repository
